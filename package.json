@@ -1,0 +1,29 @@
+{
+  "name": "lifelink-emergency-network",
+  "version": "1.0.0",
+  "description": "> **Coordinating emergency response, donors, and care teams in real time.**",
+  "main": "script.js",
+  "scripts": {
+    "start": "node server.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/sujana2622/lifelink-emergency-network.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "bugs": {
+    "url": "https://github.com/sujana2622/lifelink-emergency-network/issues"
+  },
+  "homepage": "https://github.com/sujana2622/lifelink-emergency-network#readme",
+  "dependencies": {
+    "@google/genai": "^3.6.1",
+    "@google/generative-ai": "^0.24.1",
+    "cors": "^2.8.6",
+    "dotenv": "^18.0.10",
+    "express": "^5.3.0"
+  }
+}

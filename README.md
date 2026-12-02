@@ -1,6 +1,5 @@
 # 🩸 LifeLink Emergency & Donation Network
 
-# 🏥 LifeLink – Emergency & Donation Network
 
 **Connecting patients, donors, and healthcare teams through technology.**
 
